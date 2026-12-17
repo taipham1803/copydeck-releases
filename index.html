@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CopyDeck: copy many, paste anywhere</title>
+<meta name="description" content="CopyDeck turns a block of copied text into labelled fields you paste one by one in any app. Keyboard, widgets, share sheet and clipboard history for iPhone and iPad.">
+<meta property="og:title" content="CopyDeck: copy many, paste anywhere">
+<meta property="og:description" content="Copy a whole profile once. Paste name, email, phone and address one by one, in any app.">
+<meta property="og:image" content="https://taipham1803.github.io/copydeck-releases/assets/poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#"><img src="assets/icon.png" alt="">CopyDeck</a>
+  <div class="links"><a href="#how">How it works</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="support.html" class="keep">Support</a></div>
+</div></nav>
+
+<header class="wrap hero">
+  <div>
+    <div class="eyebrow">Clipboard manager for iPhone &amp; iPad</div>
+    <h1>Copy many.<br><em>Paste anywhere.</em></h1>
+    <p class="lead">Copy a whole profile, order or address once. CopyDeck splits it into labelled fields you paste one by one in any app, from a keyboard, a widget or the share sheet.</p>
+    <div class="cta">
+      <a class="btn btn-primary" id="download" href="https://apps.apple.com/app/copydeck"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9C5.9 6.8 4.2 7.8 3.3 9.4c-1.9 3.3-.5 8.1 1.3 10.8.9 1.3 1.9 2.7 3.3 2.7 1.3-.1 1.8-.9 3.4-.9s2 .9 3.4.8c1.4 0 2.3-1.3 3.2-2.6 1-1.5 1.4-2.9 1.4-3-.1 0-2.9-1.1-2.9-4.6zM13.8 4.8c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg>Download on the App Store</a>
+      <a class="btn btn-ghost" href="#how">See how it works</a>
+    </div>
+    <p class="note">Free with a small banner · Pro $2.99/year or $4.99 once · No account</p>
+  </div>
+  <div class="video reveal">
+    <video id="promo" autoplay muted loop playsinline preload="metadata" poster="assets/poster.jpg">
+      <source src="assets/promo-vertical.mp4" type="video/mp4" media="(max-width: 900px)">
+      <source src="assets/promo.webm" type="video/webm">
+      <source src="assets/promo.mp4" type="video/mp4">
+    </video>
+    <button class="play" id="sound" aria-label="Toggle sound">Sound on</button>
+  </div>
+</header>
+
+<section id="how"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">How it works</div><h2>Stop switching apps for every field.</h2>
+  <p class="sub">Filling a form from an email, a CRM, a PDF or a chat usually means ten round trips. With CopyDeck it is one copy and ten taps.</p></div>
+  <div class="steps">
+    <div class="card reveal"><div class="num">1</div><h3>Copy the whole block</h3><p>Select a profile, signature, order or CSV row in any app and copy it once.</p>
+      <div class="fields"><div class="field"><b>Name</b>Jane Cooper</div><div class="field"><b>Email</b>jane@northwind.io</div><div class="field"><b>Phone</b>+1 415 555 0132</div><div class="field"><b>Company</b>Northwind Studio</div></div></div>
+    <div class="card reveal"><div class="num">2</div><h3>CopyDeck splits it</h3><p>Smart Split finds the labels and values: emails, phones, addresses, IBANs, dates. Rename or untick in a tap.</p></div>
+    <div class="card reveal"><div class="num">3</div><h3>Paste field by field</h3><p>Switch to the CopyDeck keyboard in the second app. Tap a field, or use <b>Insert next</b> to fill the form top to bottom.</p></div>
+  </div>
+</div></section>
+
+<section id="features" style="padding-top:20px"><div class="wrap">
+  <div class="reveal"><h2>Everything a clipboard should do.</h2><p class="sub">Built for speed: a native Rust core, instant search over 10,000 clips, and a keyboard that opens in a blink.</p></div>
+  <div class="grid">
+    <div class="card feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M7 15h10M7 11h4"/></svg></div><h3>Keyboard that pastes fields</h3><p>Text goes straight in: the clipboard is not touched and no paste prompt appears. Globe key always in reach.</p></div>
+    <div class="card feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M12 4l8 8-8 8"/></svg></div><h3>Share to a deck</h3><p>Highlight text, tap Share, pick a deck. You never leave the first app.</p></div>
+    <div class="card feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg></div><h3>Widgets &amp; Live Activity</h3><p>Copy a field from the Home or Lock Screen. Collect mode counts fields in the Dynamic Island.</p></div>
+    <div class="card feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div><h3>History with real search</h3><p>Every clip, typed and detected: links, emails, codes, JSON. Matches highlighted, pins and collections.</p></div>
+    <div class="card feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7V5a1 1 0 0 1 1-1h2M17 4h2a1 1 0 0 1 1 1v2M20 17v2a1 1 0 0 1-1 1h-2M7 20H5a1 1 0 0 1-1-1v-2M8 10h8M8 14h5"/></svg></div><h3>Scan a screenshot <span class="pro">PRO</span></h3><p>On-device text recognition turns a screenshot into a deck of fields.</p></div>
+    <div class="card feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div><h3>Secret clips <span class="pro">PRO</span></h3><p>Face ID, masked in the keyboard, left out of search, deleted after the time you choose.</p></div>
+    <div class="card feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h10M4 17h7"/></svg></div><h3>75+ transforms</h3><p>UPPER, Title, trim, JSON pretty, Base64, URL clean-up, hashes and more. Templates with {date} and {clipboard}.</p></div>
+    <div class="card feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 18a5 5 0 1 1 1-9.9A6 6 0 0 1 19 10a4 4 0 0 1-1 8H7z"/></svg></div><h3>iCloud sync <span class="pro">PRO</span></h3><p>Decks and clips on iPhone and iPad, in your own iCloud. No account, no server of ours.</p></div>
+    <div class="card feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 3L4 14h7l-1 7 9-11h-7l1-7z"/></svg></div><h3>Shortcuts &amp; Back Tap</h3><p>Save the clipboard or copy the next field with Back Tap, the Action Button or Control Center.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:20px"><div class="wrap ipad">
+  <div class="reveal"><div class="eyebrow">iPad</div><h2>Drag fields straight into the other app.</h2><p class="sub">On iPad the deck sits beside your form in Split View or Stage Manager. Drag a field onto a text box, or tap to copy. Tabs move to the top, where your thumbs are not.</p></div>
+  <img class="reveal" src="assets/ipad.png" alt="CopyDeck on iPad" loading="lazy">
+</div></section>
+
+<section style="padding-top:20px"><div class="wrap">
+  <h2 class="reveal">Five icons. Free for everyone.</h2>
+  <p class="sub reveal">Change the app icon in Settings, whatever plan you are on.</p>
+  <img class="reveal" src="assets/icons.png" alt="Five CopyDeck app icons" style="width:100%;max-width:900px;margin-top:30px" loading="lazy">
+</div></section>
+
+<section id="pricing" style="padding-top:20px"><div class="wrap">
+  <div class="reveal"><h2>Fair pricing. Restore any time.</h2><p class="sub">Free never locks what you already saved. Pro removes limits and ads.</p></div>
+  <div class="pricing">
+    <div class="card plan reveal"><span class="tag">Free</span><div class="price">$0</div><p>With a small banner</p><ul><li>100 recent clips, pins kept</li><li>2 decks of 8 fields</li><li>3 collections</li><li>Keyboard, share sheet, widgets</li><li>All five app icons</li></ul></div>
+    <div class="card plan reveal"><span class="tag">Pro yearly</span><div class="price">$2.99<small>/year</small></div><p>Everything, renews yearly</p><ul><li>Unlimited clips, decks, fields</li><li>Scan screenshots (OCR)</li><li>Secret clips with Face ID</li><li>iCloud sync, export</li><li>All transforms, templates, no ads</li></ul></div>
+    <div class="card plan best reveal"><span class="tag">Pro lifetime · best value</span><div class="price">$4.99<small> once</small></div><p>Pay once, yours forever</p><ul><li>Everything in Pro</li><li>Family Sharing</li><li>Future Pro features included</li></ul></div>
+  </div>
+</div></section>
+
+<section style="padding-top:20px"><div class="wrap" style="max-width:820px">
+  <h2 class="reveal">Questions</h2>
+  <details><summary>Why does the keyboard ask for Full Access?</summary><p>Full Access lets the CopyDeck keyboard read your decks and clips from the shared app storage on your device. The keyboard has no network code and never sends what you type anywhere.</p></details>
+  <details><summary>Do I get the “Allow Paste” prompt?</summary><p>Not when you paste with the CopyDeck keyboard: it inserts text directly. To stop the prompt when you open the app, set Settings → Apps → CopyDeck → Paste from Other Apps → Allow. The app shows you how.</p></details>
+  <details><summary>Where is my data stored?</summary><p>On your device. If you turn on iCloud sync (Pro), it is also stored in your private iCloud database. We have no servers and no accounts.</p></details>
+  <details><summary>I bought Pro on another device.</summary><p>Open Settings → Restore purchases in the app. Pro yearly and lifetime both restore on every device with your Apple Account.</p></details>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© 2026 Tai Pham · CopyDeck</span>
+  <div class="links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a><a href="mailto:codedesigndev@gmail.com">Contact</a></div>
+</div></footer>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal,.card').forEach(el=>io.observe(el));
+const v=document.getElementById('promo'),b=document.getElementById('sound');
+b.onclick=()=>{v.muted=!v.muted;b.textContent=v.muted?'Sound on':'Sound off';if(!v.muted){v.currentTime=0;v.play()}};
+</script>
+</body>
+</html>
